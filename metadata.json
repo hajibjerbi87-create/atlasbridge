@@ -1,0 +1,6 @@
+{
+  "name": "AtlasBridge Morocco",
+  "description": "Cross-border Morocco investment sourcing agent and deal origination workspace for Construction, Real Estate, Tourism, Fisheries, Mining, and Technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
