@@ -25,6 +25,9 @@ export const OFFICIAL_SOURCES: OfficialSource[] = [
   { name: 'E2E Capital', domain: 'e2ecapital.com', url: 'https://www.e2ecapital.com' },
   { name: 'SMIT Morocco', domain: 'smit.gov.ma', url: 'https://smit.gov.ma' },
   { name: 'Future Hospitality Summit', domain: 'futurehospitality.com', url: 'https://www.futurehospitality.com' },
+  { name: 'Morocco World News', domain: 'moroccoworldnews.com', url: 'https://www.moroccoworldnews.com' },
+{ name: 'Hotel Management', domain: 'hotelmanagement.net', url: 'https://www.hotelmanagement.net' },
+{ name: 'Hospitality Net', domain: 'hospitalitynet.org', url: 'https://www.hospitalitynet.org' },
 ];
 
 export const ALLOWED_COUNTRIES_BY_REGION = {
